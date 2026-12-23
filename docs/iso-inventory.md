@@ -15,3 +15,6 @@ iso-extract/. TCV.DLL holds readable clue/question text
 (shark/cave/circus reading passages) — data readable,
 same road as Mountain. Next: resource extraction from
 TCV256.DLL art, scene map, first playable shore.
+Art: TCV256.DLL "256 Color PMAPs", Borland C++ 1993,
+custom PMAP format, no BMP/PNG inside. Decoding PMAP
+is its own slice; fallback redraw original-style art.
