@@ -9,3 +9,9 @@ B and E variants each.
 Installer/registration folders INST_16, INST_32, EREG —
 not game content. Next: extract art/sound resources from
 DLLs, map scenes, first playable shore.
+
+Extracted Dec 23: 68 files, 83 MB in workspace
+iso-extract/. TCV.DLL holds readable clue/question text
+(shark/cave/circus reading passages) — data readable,
+same road as Mountain. Next: resource extraction from
+TCV256.DLL art, scene map, first playable shore.
