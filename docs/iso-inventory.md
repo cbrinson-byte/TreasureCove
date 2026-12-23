@@ -1,0 +1,11 @@
+# Treasure Cove ISO inventory — Luna, Dec 23 2026
+TREASURE_CO.iso 159 MB, ISO9660 label TREASURE_CO.
+Game data in TCVWINCD/: TCVWIN.EXE/TCVWIN32.EXE,
+TCV.DLL, TCV16.DLL (6.6 MB), TCV256.DLL (5.4 MB) art/data,
+sound DLLs TC2-TC6 + TCVSOUND (about 62 MB total),
+SOUNDS/ 26 MIDI tracks: cave, chariot, circus, closing,
+finale, intro, mouth, play areas 1-3, shark park, spooky,
+B and E variants each.
+Installer/registration folders INST_16, INST_32, EREG —
+not game content. Next: extract art/sound resources from
+DLLs, map scenes, first playable shore.
