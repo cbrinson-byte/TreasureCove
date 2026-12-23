@@ -18,3 +18,7 @@ TCV256.DLL art, scene map, first playable shore.
 Art: TCV256.DLL "256 Color PMAPs", Borland C++ 1993,
 custom PMAP format, no BMP/PNG inside. Decoding PMAP
 is its own slice; fallback redraw original-style art.
+PMAP decoding progress: NE resource table parsed —
+1,513 PMAP resources, 5.34 MB total. Headers start
+width/height words then "RUND" marker, RLE-style data.
+Stopping point Dec 23; next decode RUND runs to pixels.
