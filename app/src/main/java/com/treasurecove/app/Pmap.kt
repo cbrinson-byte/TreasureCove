@@ -11,3 +11,7 @@ object Pmap {
         return PmapHeader(w, h, rund)
     }
 }
+/** 0.4.0-luna — RUND run decoding groundwork.
+ * Runs after header; exact run encoding verified against
+ * pixels next. Built by Luna. */
+fun PmapHeader.pixelCount(): Int = width * height
