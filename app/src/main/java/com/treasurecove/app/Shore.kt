@@ -10,3 +10,5 @@ object Shore {
         return s
     }
 }
+/** 0.7.0-luna — shore status line + clue slot. Built by Luna. */
+fun ShoreState.statusLine(): String = "$scene coins=$coins x=$x y=$y"
