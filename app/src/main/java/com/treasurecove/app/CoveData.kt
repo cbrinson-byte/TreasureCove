@@ -12,3 +12,12 @@ object CoveData {
     )
     fun summary(): String = "${LEVELS.size} levels, skeleton by Luna"
 }
+/** 0.9.0-luna — clue-word slot groundwork. Built by Luna. */
+data class ClueWord(val scene: String, val word: String, val found: Boolean = false)
+object ClueWords {
+    val starter = listOf(
+        ClueWord("mouth", "shore"), ClueWord("cave", "echo"),
+        ClueWord("circus", "ring"), ClueWord("shark", "fin")
+    )
+    fun summary(): String = "clues=${starter.size} found=${starter.count { it.found }}"
+}
