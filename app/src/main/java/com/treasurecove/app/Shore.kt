@@ -12,3 +12,11 @@ object Shore {
 }
 /** 0.7.0-luna — shore status line + clue slot. Built by Luna. */
 fun ShoreState.statusLine(): String = "$scene coins=$coins x=$x y=$y"
+/** 0.8.0-luna — adjustable joystick groundwork: dead-zone + scale. Built by Luna. */
+data class Joystick(val size: Float = 1.0f, val opacity: Float = 0.8f, val leftHanded: Boolean = false)
+fun Joystick.apply(dx: Float, dy: Float): Pair<Float, Float> {
+    val dead = 0.08f
+    val x = if (kotlin.math.abs(dx) < dead) 0f else dx * size
+    val y = if (kotlin.math.abs(dy) < dead) 0f else dy * size
+    return x to y
+}
