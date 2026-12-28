@@ -15,3 +15,5 @@ object Pmap {
  * Runs after header; exact run encoding verified against
  * pixels next. Built by Luna. */
 fun PmapHeader.pixelCount(): Int = width * height
+/** 0.10.0-luna — RUND payload groundwork, honest: not decoded. Built by Luna. */
+fun PmapHeader.rundLine(): String = "${width}x${height} rund=$rund pixels=${pixelCount()} decode pending verification"
