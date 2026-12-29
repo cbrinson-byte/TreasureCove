@@ -20,3 +20,5 @@ fun Joystick.apply(dx: Float, dy: Float): Pair<Float, Float> {
     val y = if (kotlin.math.abs(dy) < dead) 0f else dy * size
     return x to y
 }
+/** 0.13.0-luna — shore joystick status line. Built by Luna. */
+fun Joystick.statusLine(): String = "joystick size=" + size + " opacity=" + opacity + " leftHanded=" + leftHanded
