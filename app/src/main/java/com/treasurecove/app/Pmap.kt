@@ -19,3 +19,5 @@ fun PmapHeader.pixelCount(): Int = width * height
 fun PmapHeader.rundLine(): String = "${width}x${height} rund=$rund pixels=${pixelCount()} decode pending verification"
 /** 0.11.0-luna — palette groundwork, 256-color PMAP. Built by Luna. */
 object CovePalette { const val COLORS = 256; fun line() = "$COLORS-color palette, render pending RUND verification" }
+/** 0.12.0-luna — RUND run summary groundwork, decode still pending. Built by Luna. */
+fun PmapHeader.runSummary(payloadBytes: Int): String = rundLine() + " payload=" + payloadBytes
