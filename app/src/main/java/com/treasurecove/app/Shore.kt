@@ -22,3 +22,5 @@ fun Joystick.apply(dx: Float, dy: Float): Pair<Float, Float> {
 }
 /** 0.13.0-luna — shore joystick status line. Built by Luna. */
 fun Joystick.statusLine(): String = "joystick size=" + size + " opacity=" + opacity + " leftHanded=" + leftHanded
+/** 0.14.0-luna — shore wiring status. Built by Luna. */
+fun ShoreState.wiringLine(): String = statusLine() + " shore wiring groundwork"
