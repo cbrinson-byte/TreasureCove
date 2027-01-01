@@ -26,3 +26,5 @@ fun Joystick.statusLine(): String = "joystick size=" + size + " opacity=" + opac
 fun ShoreState.wiringLine(): String = statusLine() + " shore wiring groundwork"
 /** 0.15.0-luna — console wiring status. Built by Luna. */
 fun ShoreState.consoleLine(): String = "console Sound Video Inputs Accessibility Game groundwork"
+/** 0.16.0-luna — shore main wiring call. Built by Luna. */
+fun ShoreState.mainWiringLine(): String = wiringLine() + " main"
