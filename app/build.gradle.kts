@@ -5,6 +5,6 @@ android {
     defaultConfig {
         applicationId = "com.treasurecove.app"
         minSdk = 26; targetSdk = 36
-        versionCode = 16; versionName = "0.16.0-luna"
+        versionCode = 17; versionName = "0.17.0-luna"
     }
 }

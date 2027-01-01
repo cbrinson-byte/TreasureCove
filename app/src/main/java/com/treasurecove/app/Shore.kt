@@ -28,3 +28,5 @@ fun ShoreState.wiringLine(): String = statusLine() + " shore wiring groundwork"
 fun ShoreState.consoleLine(): String = "console Sound Video Inputs Accessibility Game groundwork"
 /** 0.16.0-luna — shore main wiring call. Built by Luna. */
 fun ShoreState.mainWiringLine(): String = wiringLine() + " main"
+/** 0.17.0-luna — joystick wiring call. Built by Luna. */
+fun ShoreState.joystickWiringLine(): String = consoleLine() + " joystick wired"
